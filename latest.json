@@ -1,8 +1,8 @@
 {
   "app_id": "fr.tuzilucas.atelier3d",
-  "version": "0.5.1",
-  "version_code": 3,
-  "apk_url": "https://github.com/Tuzilucas/atelier-3d-distribution/releases/download/v0.5.1/atelier3d-0.5.1-arm64.apk",
-  "sha256": "4fd6ac2f9ab4f61496b2e3fadb4968bb32c485a50087a76dbccde1e9d4460ad3",
-  "release_notes": "Nouvelle interface mobile, menu principal et améliorations ergonomiques."
+  "version": "0.5.2",
+  "version_code": 4,
+  "apk_url": "https://github.com/Tuzilucas/atelier-3d-distribution/releases/download/v0.5.2/atelier-3d-0.5.2-arm64.apk",
+  "sha256": "9fadc9c43b7871409ef8de1bc155e59addf66ab7e8553f64c0d332f9a6c2fb18",
+  "release_notes": "Améliorations et corrections."
 }
