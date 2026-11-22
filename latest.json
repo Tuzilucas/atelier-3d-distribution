@@ -1,0 +1,8 @@
+{
+  "app_id": "fr.tuzilucas.atelier3d",
+  "version": "0.5.0",
+  "version_code": 2,
+  "apk_url": "https://github.com/Tuzilucas/atelier-3d-distribution/releases/download/v0.5.0/atelier3d-0.5.0-arm64.apk",
+  "sha256": "df01ead819e6234f406952792a30a76461919f45bcbddf11acbdf50e39040230",
+  "release_notes": "Première version Android signée avec système de mise à jour intégré."
+}
